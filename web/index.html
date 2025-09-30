@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="darkreader-lock">
+    <title>Loading</title>
+    <link rel="icon" type="image/png" href="assets/rocket.png" />
+    <style>
+        @import './style.scss';
+    </style>
+    <script type="module">
+        import process from "process";
+        import EventEmitter from "events";
+        import {Buffer} from "buffer";
+        window.Buffer = Buffer;
+        window.process = process;
+        window.EventEmitter = EventEmitter;
+    </script>
+    <script type="module" src="index.ts"></script>
+</head>
+<body>
+    <div id="app" autofocus class="flex h-screen flex-col"></div>
+</body>
+</html>
